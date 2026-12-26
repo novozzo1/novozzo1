@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="NOVOZZO Hacker Terminal Banner">
+  <defs>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#00FF41" fill-opacity="0.03"/>
+    </pattern>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#00FF41" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="screenGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071B0C"/>
+      <stop offset="100%" stop-color="#020804"/>
+    </linearGradient>
+    <linearGradient id="amberGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1403"/>
+      <stop offset="100%" stop-color="#080501"/>
+    </linearGradient>
+    <clipPath id="type1"><rect x="34" y="138" width="350" height="22"><animate attributeName="width" values="0;350;350" keyTimes="0;0.22;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type2"><rect x="34" y="168" width="350" height="22"><animate attributeName="width" values="0;0;350;350" keyTimes="0;0.22;0.44;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type3"><rect x="34" y="198" width="360" height="22"><animate attributeName="width" values="0;0;360;360" keyTimes="0;0.44;0.68;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
+  </defs>
+
+  <!-- Pure Black Terminal Base -->
+  <rect width="900" height="340" rx="8" fill="#000000"/>
+  <rect width="900" height="340" rx="8" fill="url(#grid)"/>
+  <rect width="900" height="340" rx="8" fill="url(#scanlines)"/>
+  <rect x="1" y="1" width="898" height="338" rx="7" fill="none" stroke="#183820" stroke-width="1.5"/>
+
+  <!-- Corner HUD Brackets -->
+  <path d="M 14 34 L 14 14 L 34 14" fill="none" stroke="#00FF41" stroke-width="2"/>
+  <path d="M 866 14 L 886 14 L 886 34" fill="none" stroke="#00FF41" stroke-width="2"/>
+  <path d="M 14 306 L 14 326 L 34 326" fill="none" stroke="#FFB000" stroke-width="2"/>
+  <path d="M 866 326 L 886 326 L 886 306" fill="none" stroke="#FFB000" stroke-width="2"/>
+
+  <!-- Top Terminal Chrome Bar -->
+  <rect x="18" y="18" width="864" height="28" rx="4" fill="#060B07" stroke="#152E1B" stroke-width="1"/>
+  <circle cx="34" cy="32" r="4.5" fill="#00FF41">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="50" cy="32" r="4.5" fill="#FFB000" fill-opacity="0.85"/>
+  <circle cx="66" cy="32" r="4.5" fill="#23422B"/>
+  <text x="86" y="36" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#8FB899" letter-spacing="1.2">NOVOZZO@KAVINDU-IT-SOLUTION:~  //  SYSTEM_TERMINAL</text>
+  <text x="868" y="36" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#00FF41">[NODE: ONLINE]</text>
+
+  <!-- Left Identity & Typing Block -->
+  <text x="34" y="76" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#FFB000" letter-spacing="2">KAVINDU IT SOLUTION // DEV_ID</text>
+  <text x="34" y="114" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="36" font-weight="700" fill="#00FF41" letter-spacing="3">NOVOZZO</text>
+  <rect x="34" y="124" width="215" height="2" fill="#00FF41" fill-opacity="0.5"/>
+
+  <g clip-path="url(#type1)">
+    <text x="34" y="154" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#DDFCE4"><tspan fill="#00FF41">&gt; </tspan>kavindugimhan // Software Developer</text>
+  </g>
+  <g clip-path="url(#type2)">
+    <text x="34" y="184" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#DDFCE4"><tspan fill="#FFB000">&gt; </tspan>Automation Engineer &amp; Builder</text>
+  </g>
+  <g clip-path="url(#type3)">
+    <text x="34" y="214" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#98C7A3"><tspan fill="#00FF41">&gt; </tspan>Automating everything twice-over_</text>
+  </g>
+
+  <!-- Telemetry Pills (Bottom Left) -->
+  <rect x="34" y="246" width="118" height="26" rx="4" fill="#07160B" stroke="#00FF41" stroke-opacity="0.55"/>
+  <text x="93" y="263" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#00FF41">PYTHON / API</text>
+
+  <rect x="162" y="246" width="128" height="26" rx="4" fill="#161003" stroke="#FFB000" stroke-opacity="0.55"/>
+  <text x="226" y="263" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#FFB000">TS / REACT / UI</text>
+
+  <rect x="300" y="246" width="108" height="26" rx="4" fill="#07160B" stroke="#00FF41" stroke-opacity="0.55"/>
+  <text x="354" y="263" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#00FF41">AUTOMATION</text>
+
+  <text x="34" y="302" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#5F8068">ACCESS: PUBLIC_INTERFACE  |  PRIVATE_CORES: ISOLATED</text>
+
+  <!-- Right Side: Multi-Monitor Desk + Pixel/Vector LEGO Character -->
+  <g transform="translate(450, 56)">
+    <!-- Ambient desk glow -->
+    <ellipse cx="215" cy="238" rx="195" ry="18" fill="#00FF41" fill-opacity="0.12"/>
+
+    <!-- LEFT MONITOR (Code Matrix) -->
+    <g transform="translate(12, 54) skewY(6)">
+      <rect x="0" y="0" width="116" height="82" rx="4" fill="#040B06" stroke="#00FF41" stroke-width="1.5"/>
+      <rect x="4" y="4" width="108" height="74" rx="2" fill="url(#screenGlow)"/>
+      <rect x="4" y="4" width="108" height="12" fill="#0C2412"/>
+      <text x="9" y="13" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" fill="#00FF41">BOT_ENGINE.PY</text>
+      <rect x="10" y="22" width="52" height="3" fill="#00FF41" fill-opacity="0.8"/>
+      <rect x="10" y="30" width="84" height="3" fill="#46B860" fill-opacity="0.6"/>
+      <rect x="18" y="38" width="66" height="3" fill="#FFB000" fill-opacity="0.8"/>
+      <rect x="18" y="46" width="76" height="3" fill="#00FF41" fill-opacity="0.55"/>
+      <rect x="10" y="54" width="44" height="3" fill="#46B860" fill-opacity="0.7"/>
+      <rect x="10" y="62" width="68" height="3" fill="#00FF41" fill-opacity="0.85">
+        <animate attributeName="width" values="18;78;18" dur="2.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="52" y="82" width="12" height="22" fill="#182A1D"/>
+    </g>
+
+    <!-- RIGHT MONITOR (Telemetry & Amber Radar) -->
+    <g transform="translate(298, 54) skewY(-6)">
+      <rect x="0" y="0" width="116" height="82" rx="4" fill="#0B0803" stroke="#FFB000" stroke-width="1.5"/>
+      <rect x="4" y="4" width="108" height="74" rx="2" fill="url(#amberGlow)"/>
+      <rect x="4" y="4" width="108" height="12" fill="#281A04"/>
+      <text x="9" y="13" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="7.5" fill="#FFB000">API // STREAM</text>
+      <!-- Signal bars -->
+      <rect x="14" y="52" width="10" height="18" fill="#FFB000" fill-opacity="0.7"/>
+      <rect x="28" y="42" width="10" height="28" fill="#FFB000" fill-opacity="0.85"/>
+      <rect x="42" y="32" width="10" height="38" fill="#00FF41"/>
+      <rect x="56" y="46" width="10" height="24" fill="#FFB000" fill-opacity="0.8"/>
+      <rect x="70" y="28" width="10" height="42" fill="#00FF41">
+        <animate attributeName="height" values="24;44;24" dur="1.9s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="46;26;46" dur="1.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="84" y="36" width="10" height="34" fill="#FFB000"/>
+      <rect x="52" y="82" width="12" height="22" fill="#2A2112"/>
+    </g>
+
+    <!-- CENTER MONITOR (Main Terminal Behind LEGO Operator) -->
+    <g transform="translate(136, 8)">
+      <rect x="0" y="0" width="154" height="98" rx="5" fill="#040B06" stroke="#00FF41" stroke-width="2"/>
+      <rect x="5" y="5" width="144" height="88" rx="3" fill="url(#screenGlow)"/>
+      <text x="14" y="22" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9" fill="#00FF41">&gt;_ GW_VAULT // NOVOANTI</text>
+      <line x1="12" y1="28" x2="142" y2="28" stroke="#00FF41" stroke-opacity="0.35"/>
+      <text x="14" y="44" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#FFB000">[SYS: ACTIVE]</text>
+      <rect x="14" y="54" width="110" height="4" fill="#00FF41" fill-opacity="0.7"/>
+      <rect x="14" y="64" width="84" height="4" fill="#00FF41" fill-opacity="0.45"/>
+      <rect x="14" y="74" width="8" height="10" fill="#00FF41">
+        <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="70" y="98" width="14" height="30" fill="#182A1D"/>
+    </g>
+
+    <!-- Desk Surface -->
+    <rect x="6" y="196" width="414" height="12" rx="3" fill="#0D1610" stroke="#00FF41" stroke-opacity="0.55" stroke-width="1.5"/>
+    <!-- Mechanical Keyboard on Desk -->
+    <polygon points="154,196 272,196 280,204 146,204" fill="#112216" stroke="#00FF41" stroke-opacity="0.7"/>
+    <rect x="164" y="198" width="96" height="2.5" fill="#FFB000" fill-opacity="0.7"/>
+
+    <!-- LEGO CHARACTER OPERATOR (Center Foreground at Desk) -->
+    <g transform="translate(154, 78)">
+      <!-- Chair Backrest -->
+      <rect x="20" y="34" width="78" height="72" rx="8" fill="#111613" stroke="#2D4A35" stroke-width="2"/>
+      <!-- LEGO Torso (Black Tee) -->
+      <path d="M 26 74 L 92 74 L 100 124 L 18 124 Z" fill="#101311" stroke="#00FF41" stroke-opacity="0.65" stroke-width="1.5"/>
+      <text x="59" y="98" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" fill="#FFB000">NOVOZZO</text>
+      <text x="59" y="110" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="6.5" fill="#00FF41">KAVINDU.IT</text>
+
+      <!-- LEGO Arms & Classic C-Hands typing -->
+      <rect x="8" y="80" width="16" height="34" rx="6" fill="#F29E23" stroke="#9C5F0B" stroke-width="1.5"/>
+      <rect x="94" y="80" width="16" height="34" rx="6" fill="#F29E23" stroke="#9C5F0B" stroke-width="1.5"/>
+      <!-- Left & Right LEGO Hands on Keyboard -->
+      <path d="M 18 114 C 12 114 12 128 22 128 L 32 128 L 32 122 L 22 122 L 22 114 Z" fill="#F5A623" stroke="#9C5F0B" stroke-width="1.2"/>
+      <path d="M 100 114 C 106 114 106 128 96 128 L 86 128 L 86 122 L 96 122 L 96 114 Z" fill="#F5A623" stroke="#9C5F0B" stroke-width="1.2"/>
+
+      <!-- LEGO Neck Stud -->
+      <rect x="46" y="64" width="26" height="10" rx="2" fill="#E08F18"/>
+
+      <!-- LEGO Head -->
+      <rect x="31" y="20" width="56" height="48" rx="12" fill="#F5A623" stroke="#B36D0D" stroke-width="1.5"/>
+      <!-- Curly Black LEGO Hair Clusters -->
+      <g fill="#161817" stroke="#2D3630" stroke-width="1">
+        <circle cx="38" cy="20" r="9"/>
+        <circle cx="50" cy="14" r="10"/>
+        <circle cx="64" cy="13" r="10"/>
+        <circle cx="78" cy="19" r="9"/>
+        <circle cx="32" cy="28" r="7"/>
+        <circle cx="85" cy="27" r="7"/>
+        <circle cx="44" cy="22" r="7"/>
+        <circle cx="58" cy="20" r="8"/>
+        <circle cx="71" cy="21" r="7"/>
+      </g>
+      <!-- Black Glasses + Green Monitor Reflection -->
+      <rect x="36" y="37" width="19" height="12" rx="2.5" fill="#0B190E" stroke="#0B0C0B" stroke-width="2.2"/>
+      <rect x="63" y="37" width="19" height="12" rx="2.5" fill="#0B190E" stroke="#0B0C0B" stroke-width="2.2"/>
+      <line x1="55" y1="42" x2="63" y2="42" stroke="#0B0C0B" stroke-width="2.2"/>
+      <!-- Eyes + Terminal Glow Glint -->
+      <circle cx="45" cy="43" r="2.2" fill="#00FF41"/>
+      <circle cx="72" cy="43" r="2.2" fill="#00FF41"/>
+      <!-- Determined Mouth -->
+      <line x1="52" y1="57" x2="66" y2="57" stroke="#2A1B06" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

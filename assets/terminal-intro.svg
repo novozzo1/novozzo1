@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 205" width="900" height="205" role="img" aria-label="NOVOZZO Terminal Introduction">
+  <defs>
+    <pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#00FF41" fill-opacity="0.028"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="205" rx="8" fill="#030504" stroke="#1E3F26" stroke-width="1.5"/>
+  <rect width="900" height="205" rx="8" fill="url(#crt)"/>
+
+  <rect x="1" y="1" width="898" height="30" rx="7" fill="#080E09"/>
+  <line x1="1" y1="31" x2="899" y2="31" stroke="#193320" stroke-width="1"/>
+  <text x="18" y="20" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#00FF41">root@novozzo:~# ./identity.sh</text>
+  <text x="882" y="20" text-anchor="end" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#FFB000">SHELL: ZSH // CRT_MODE</text>
+
+  <text x="24" y="60" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00FF41">&gt; whoami</text>
+  <text x="24" y="80" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#EFF5F0">NOVOZZO  <tspan fill="#FFB000" font-weight="400">// kavindugimhan — Software Developer &amp; Automation Engineer @ KAVINDU IT SOLUTION</tspan></text>
+
+  <text x="24" y="112" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00FF41">&gt; current_focus</text>
+  <text x="24" y="132" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#B1BFB6">Software  <tspan fill="#00FF41">|</tspan>  Automation  <tspan fill="#00FF41">|</tspan>  AI  <tspan fill="#00FF41">|</tspan>  Creative Technology</text>
+
+  <text x="24" y="164" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#00FF41">&gt; philosophy</text>
+  <text x="24" y="184" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#FFB000">If I have to do it twice, I'll automate it.<tspan fill="#00FF41"> _<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+</svg>
