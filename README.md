@@ -111,19 +111,12 @@ I build software that eliminates friction. Whether it's packaging standalone Win
 <div align="center">
 
 <a href="https://github.com/novozzo1">
-  <img src="https://github-readme-stats.vercel.app/api?username=novozzo1&show_icons=true&hide_border=false&bg_color=000000&border_color=183820&title_color=00FF41&icon_color=FFB000&text_color=B1BFB6&ring_color=00FF41" alt="NOVOZZO GitHub Stats" height="165" />
-</a>
-<a href="https://github.com/novozzo1">
-  <img src="https://streak-stats.demolab.com/?user=novozzo1&background=000000&border=183820&stroke=183820&ring=00FF41&fire=FFB000&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=FFB000&sideLabels=8FB899&dates=5F8068" alt="NOVOZZO Contribution Streak" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=novozzo1&background=000000&border=183820&stroke=183820&ring=00FF41&fire=FFB000&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=FFB000&sideLabels=8FB899&dates=5F8068" alt="NOVOZZO Contribution Streak" height="175" />
 </a>
 
-<br /><br />
+<br />
 
-<a href="https://github.com/novozzo1">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=novozzo1&bg_color=000000&color=00FF41&line=00FF41&point=FFB000&area=true&area_color=00FF41&hide_border=false&custom_title=CONTRIBUTION%20ACTIVITY%20%2F%2F%20%40novozzo1" alt="NOVOZZO Contribution Activity Graph" width="100%" />
-</a>
-
-<sub><i>Note: Private repositories remain isolated; only public activity or anonymized private contribution counts (when enabled in GitHub settings) appear above.</i></sub>
+<sub><i>Contribution graph &amp; private activity counts appear below once enabled in GitHub profile settings. Private repositories remain isolated.</i></sub>
 
 </div>
 
